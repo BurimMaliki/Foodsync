@@ -12,7 +12,7 @@ function App() {
   const [currentUser, setCurrentUser] = useState(null);
   const [activeTab, setActiveTab] = useState('recommendations');
   const [selectedDay, setSelectedDay] = useState('Montag');
-  const [refresh, setRefresh] = useState(0);
+  const [, setRefresh] = useState(0);
   const [showProfilEdit, setShowProfilEdit] = useState(false);
   const [showEinkaufsliste, setShowEinkaufsliste] = useState(false);
 
